@@ -3,7 +3,7 @@
 🎓 B.E. Electronics & Communication Engineering — V.S.B. Engineering College (2025)  
 💼 Aspiring Java Developer | Spring Boot | IoT | Web Technologies  
 📍 Coimbatore, Tamil Nadu  
-📧 sshreejaa25@gmail.com | [LinkedIn](www.linkedin.com/in/sshreejaasubramani)
+📧 sshreejaa25@gmail.com | [LinkedIn](https://www.linkedin.com/in/sshreejaasubramani)
 
 ---
 
